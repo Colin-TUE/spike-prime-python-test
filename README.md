@@ -1,4 +1,4 @@
-# Spike Python Project
+# Spike Prime Python PyBricks Test Project
 
 This repository contains Python code for interacting with LEGO® SPIKE™ Prime using PyBricks.
 
